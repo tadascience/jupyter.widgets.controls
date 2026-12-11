@@ -84,7 +84,7 @@ close(generated_dom_file)
 # DirectionalLink
 
 # TODO: update jupyter.widgets.generate to handle _options_label
-#       https://github.com/romainfrancois/jupyter.widgets.generate/issues/7
+#       https://github.com/tadascience/jupyter.widgets.generate/issues/7
 # writeLines(generate_dom_widget("ToggleButtons", style = "ToggleButtonsStyle"), "R/generated-ToggleButtons.R")
 
 # Audio

@@ -5,7 +5,7 @@
 
 <!-- badges: start -->
 
-[![R-CMD-check](https://github.com/romainfrancois/jupyter.widgets.controls/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/romainfrancois/jupyter.widgets.controls/actions/workflows/R-CMD-check.yaml)
+[![R-CMD-check](https://github.com/tadascience/jupyter.widgets.controls/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/tadascience/jupyter.widgets.controls/actions/workflows/R-CMD-check.yaml)
 <!-- badges: end -->
 
 jupyter.widgets.controls is a proof of concept package for jupyter
@@ -18,7 +18,7 @@ You can install the development version of jupyter.widgets.controls from
 
 ``` r
 # install.packages("devtools")
-devtools::install_github("romainfrancois/jupyter.widgets.controls")
+devtools::install_github("tadascience/jupyter.widgets.controls")
 ```
 
 ## Example
